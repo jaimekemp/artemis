@@ -2,7 +2,7 @@
    ARTEMIS — SERVICE WORKER (Network-First for Code/JSON, Cache-First for Icons)
    ============================================================================ */
 
-const CACHE_NAME = 'artemis-v1';
+const CACHE_NAME = 'artemis-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
