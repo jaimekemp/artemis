@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-sign="sagittarius">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="artemis" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" id="themeColorMeta" content="rgb(242, 220, 209)" />
+  <title>artemis</title>
+
+  <!-- PWA Manifest & App Icons -->
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon/app-artemis-icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon/app-artemis-icon-192.png" />
+
+  <!-- Google Fonts: Xanh Mono (Regular & Italic) + PT Mono (Regular & Bold) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=PT+Mono:wght@400;700&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet" />
+
+  <!-- App Stylesheet -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- QA PREVIEW — SAFE TO DELETE WHEN DONE TESTING -->
+  <button class="qa-fab" id="qaFabBtn" type="button" aria-label="Open QA Preview">
+    ✦ QA / Preview
+  </button>
+
+  <!-- Main Single-Screen Mobile App Frame -->
+  <main class="phone-frame" id="appRoot" data-sign="sagittarius">
+
+    <!-- 1. TOP HEADER ROW -->
+    <header class="top-header">
+      <div class="header-left">
+        <div class="brand-row">
+          <button class="star-btn" id="starTrigger" type="button" title="Triple-tap for QA / Preview">
+            <svg class="star-svg" viewBox="0 0 100 100" aria-hidden="true">
+              <polygon points="50.0,72.13 27.75,98.75 34.68,64.75 0.0,63.95 30.9,48.18 9.9,20.56 41.5,34.89 50.0,1.25 58.5,34.89 90.1,20.56 69.1,48.18 100.0,63.95 65.32,64.75 72.25,98.75" />
+            </svg>
+          </button>
+          <span class="header-text" id="ownerNameDisplay">jaime kemp</span>
+        </div>
+        <span class="header-text" id="ownerLocationDisplay">vancouver, bc</span>
+      </div>
+      <div class="header-text" id="dateDisplay">--/--/----</div>
+    </header>
+
+    <!-- 2. HERO MOON & OVERLAPPING HIGHLIGHT-BAR TYPOGRAPHY -->
+    <section class="hero-moon-section" aria-label="Current Moon Phase and Sign">
+      <div class="moon-stage">
+        <svg class="moon-svg" id="moonSvg" viewBox="0 0 200 200" aria-hidden="true"></svg>
+
+        <!-- Upper Right-Aligned Stack -->
+        <div class="phase-overlay">
+          <span class="hl-bar phase-word" id="phaseWord1">Waxing</span>
+          <span class="hl-bar phase-word" id="phaseWord2">Gibbous</span>
+          <span class="hl-bar illumination-bar" id="illuminationDisplay">illumination: 50%</span>
+        </div>
+
+        <!-- Lower Left-Aligned Stack -->
+        <div class="sign-overlay">
+          <span class="hl-bar in-bar">*in</span>
+          <span class="hl-bar sign-bar" id="signDisplay">sagittarius</span>
+          <span class="hl-bar house-degree-bar" id="houseDegreeDisplay">8th HOUSE, 00°00'</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PHASE VIBE BLOCK -->
+    <section class="phase-vibe-section" aria-label="Phase Vibe">
+      <div class="phase-vibe-label">phase vibe:</div>
+      <div class="phase-vibe-copy" id="phaseVibeDisplay">loading vibe...</div>
+    </section>
+
+    <!-- 4. ASPECT ALERTS SECTION -->
+    <section class="alerts-section" aria-label="Aspect Alerts">
+      <div class="alerts-header">
+        <h2 class="alerts-title">ASPECT ALERTS:</h2>
+        <div class="mode-toggle" role="tablist" aria-label="Alert timeframe">
+          <button class="mode-btn active" id="btnNow" type="button" role="tab" aria-selected="true">NOW</button>
+          <button class="mode-btn" id="btn3Day" type="button" role="tab" aria-selected="false">3-DAY</button>
+        </div>
+      </div>
+
+      <div class="alerts-box" id="alertsBox">
+        <button class="tap-zone left" id="tapPrev" type="button" aria-label="Previous alert"></button>
+        <button class="tap-zone right" id="tapNext" type="button" aria-label="Next alert"></button>
+
+        <div class="card-viewport">
+          <div class="card-track" id="cardTrack"></div>
+        </div>
+
+        <div class="carousel-footer" id="carouselFooter"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- QA PREVIEW — SAFE TO DELETE WHEN DONE TESTING -->
+  <div class="qa-backdrop" id="qaBackdrop"></div>
+  <aside class="qa-drawer" id="qaDrawer" aria-label="QA Preview Controls">
+    <div class="qa-header">
+      <span class="qa-title">✦ Design QA / Preview</span>
+      <button class="qa-close" id="qaCloseBtn" type="button">Close</button>
+    </div>
+
+    <div class="qa-status" id="qaStatusText">Mode: LIVE TIME</div>
+
+    <div class="qa-group">
+      <span class="qa-label">Mode</span>
+      <div class="qa-grid-2">
+        <button class="qa-chip active" id="qaModeLive" type="button">Live Time</button>
+        <button class="qa-chip" id="qaModeReset" type="button">Reset Now</button>
+      </div>
+    </div>
+
+    <div class="qa-group">
+      <span class="qa-label">Time Scrubber (Tests Live Math)</span>
+      <div class="qa-grid">
+        <button class="qa-chip" data-scrub="-24" type="button">-24h</button>
+        <button class="qa-chip" data-scrub="-6" type="button">-6h</button>
+        <button class="qa-chip" data-scrub="0" type="button">NOW</button>
+        <button class="qa-chip" data-scrub="6" type="button">+6h</button>
+        <button class="qa-chip" data-scrub="24" type="button">+24h</button>
+        <button class="qa-chip" data-scrub="72" type="button">+3d</button>
+      </div>
+    </div>
+
+    <div class="qa-group">
+      <span class="qa-label">Preview Sign Palette (12)</span>
+      <div class="qa-grid" id="qaSignGrid"></div>
+    </div>
+
+    <div class="qa-group">
+      <span class="qa-label">Preview Moon Phase SVG (8)</span>
+      <div class="qa-grid-2" id="qaPhaseGrid"></div>
+    </div>
+  </aside>
+
+  <!-- App Scripts -->
+  <script src="./js/astro.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

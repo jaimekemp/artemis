@@ -1,0 +1,861 @@
+/* ==========================================================================
+   1. EXACT 12 SIGN COLOR PALETTES (Excel RGB Source of Truth)
+   ========================================================================== */
+:root {
+  --font-serif: 'Xanh Mono', monospace;
+  --font-mono: 'PT Mono', monospace;
+  --transition-theme: 250ms ease;
+
+  /* Default fallback (Aries) */
+  --bg: rgb(255, 189, 189);
+  --star: rgb(170, 53, 53);
+  --header-text: rgb(170, 53, 53);
+  --moon-info-text: rgb(250, 250, 223);
+  --moon-info-bg: rgb(226, 71, 71);
+  --phase-vibe-text: rgb(170, 53, 53);
+  --alerts-text: rgb(170, 53, 53);
+  --alerts-outline: rgb(170, 53, 53);
+  --alerts-dots: rgb(170, 53, 53);
+  --moon-light: rgb(250, 250, 223);
+  --moon-dark: rgb(241, 241, 159);
+}
+
+[data-sign="aries"] {
+  --bg: rgb(255, 189, 189);
+  --star: rgb(170, 53, 53);
+  --header-text: rgb(170, 53, 53);
+  --moon-info-text: rgb(250, 250, 223);
+  --moon-info-bg: rgb(226, 71, 71);
+  --phase-vibe-text: rgb(170, 53, 53);
+  --alerts-text: rgb(170, 53, 53);
+  --alerts-outline: rgb(170, 53, 53);
+  --alerts-dots: rgb(170, 53, 53);
+  --moon-light: rgb(250, 250, 223);
+  --moon-dark: rgb(241, 241, 159);
+}
+
+[data-sign="taurus"] {
+  --bg: rgb(24, 63, 24);
+  --star: rgb(235, 217, 234);
+  --header-text: rgb(235, 217, 234);
+  --moon-info-text: rgb(169, 255, 169);
+  --moon-info-bg: rgb(118, 30, 158);
+  --phase-vibe-text: rgb(169, 255, 169);
+  --alerts-text: rgb(169, 255, 169);
+  --alerts-outline: rgb(169, 255, 169);
+  --alerts-dots: rgb(169, 255, 169);
+  --moon-light: rgb(235, 217, 234);
+  --moon-dark: rgb(214, 180, 214);
+}
+
+[data-sign="gemini"] {
+  --bg: rgb(133, 151, 255);
+  --star: rgb(202, 255, 100);
+  --header-text: rgb(202, 255, 100);
+  --moon-info-text: rgb(202, 255, 100);
+  --moon-info-bg: rgb(59, 59, 183);
+  --phase-vibe-text: rgb(255, 255, 255);
+  --alerts-text: rgb(255, 255, 255);
+  --alerts-outline: rgb(255, 255, 255);
+  --alerts-dots: rgb(255, 255, 255);
+  --moon-light: rgb(247, 255, 143);
+  --moon-dark: rgb(168, 196, 69);
+}
+
+[data-sign="cancer"] {
+  --bg: rgb(218, 227, 234);
+  --star: rgb(255, 95, 64);
+  --header-text: rgb(255, 95, 64);
+  --moon-info-text: rgb(255, 198, 187);
+  --moon-info-bg: rgb(44, 62, 109);
+  --phase-vibe-text: rgb(255, 95, 64);
+  --alerts-text: rgb(255, 95, 64);
+  --alerts-outline: rgb(255, 95, 64);
+  --alerts-dots: rgb(255, 95, 64);
+  --moon-light: rgb(255, 255, 255);
+  --moon-dark: rgb(152, 187, 211);
+}
+
+[data-sign="leo"] {
+  --bg: rgb(252, 142, 94);
+  --star: rgb(255, 242, 206);
+  --header-text: rgb(255, 242, 206);
+  --moon-info-text: rgb(255, 102, 102);
+  --moon-info-bg: rgb(255, 242, 206);
+  --phase-vibe-text: rgb(255, 242, 206);
+  --alerts-text: rgb(255, 242, 206);
+  --alerts-outline: rgb(255, 242, 206);
+  --alerts-dots: rgb(255, 242, 206);
+  --moon-light: rgb(255, 193, 179);
+  --moon-dark: rgb(255, 102, 102);
+}
+
+[data-sign="virgo"] {
+  --bg: rgb(76, 60, 15);
+  --star: rgb(136, 199, 255);
+  --header-text: rgb(136, 199, 255);
+  --moon-info-text: rgb(255, 255, 233);
+  --moon-info-bg: rgb(148, 170, 19);
+  --phase-vibe-text: rgb(136, 199, 255);
+  --alerts-text: rgb(136, 199, 255);
+  --alerts-outline: rgb(136, 199, 255);
+  --alerts-dots: rgb(136, 199, 255);
+  --moon-light: rgb(136, 199, 255);
+  --moon-dark: rgb(0, 114, 239);
+}
+
+[data-sign="libra"] {
+  --bg: rgb(255, 255, 233);
+  --star: rgb(193, 17, 139);
+  --header-text: rgb(193, 17, 139);
+  --moon-info-text: rgb(255, 255, 233);
+  --moon-info-bg: rgb(193, 17, 139);
+  --phase-vibe-text: rgb(193, 17, 139);
+  --alerts-text: rgb(193, 17, 139);
+  --alerts-outline: rgb(193, 17, 139);
+  --alerts-dots: rgb(193, 17, 139);
+  --moon-light: rgb(255, 179, 237);
+  --moon-dark: rgb(255, 128, 222);
+}
+
+[data-sign="scorpio"] {
+  --bg: rgb(140, 27, 54);
+  --star: rgb(244, 217, 202);
+  --header-text: rgb(244, 217, 202);
+  --moon-info-text: rgb(244, 217, 202);
+  --moon-info-bg: rgb(73, 25, 32);
+  --phase-vibe-text: rgb(244, 217, 202);
+  --alerts-text: rgb(244, 217, 202);
+  --alerts-outline: rgb(244, 217, 202);
+  --alerts-dots: rgb(244, 217, 202);
+  --moon-light: rgb(244, 217, 202);
+  --moon-dark: rgb(96, 38, 96);
+}
+
+[data-sign="sagittarius"] {
+  --bg: rgb(242, 220, 209);
+  --star: rgb(137, 0, 107);
+  --header-text: rgb(137, 0, 107);
+  --moon-info-text: rgb(242, 220, 209);
+  --moon-info-bg: rgb(137, 0, 107);
+  --phase-vibe-text: rgb(137, 0, 107);
+  --alerts-text: rgb(137, 0, 107);
+  --alerts-outline: rgb(137, 0, 107);
+  --alerts-dots: rgb(137, 0, 107);
+  --moon-light: rgb(239, 154, 154);
+  --moon-dark: rgb(216, 78, 78);
+}
+
+[data-sign="capricorn"] {
+  --bg: rgb(3, 63, 73);
+  --star: rgb(255, 250, 153);
+  --header-text: rgb(255, 250, 153);
+  --moon-info-text: rgb(255, 254, 236);
+  --moon-info-bg: rgb(45, 140, 97);
+  --phase-vibe-text: rgb(255, 250, 153);
+  --alerts-text: rgb(255, 250, 153);
+  --alerts-outline: rgb(255, 250, 153);
+  --alerts-dots: rgb(255, 250, 153);
+  --moon-light: rgb(255, 250, 153);
+  --moon-dark: rgb(198, 187, 111);
+}
+
+[data-sign="aquarius"] {
+  --bg: rgb(21, 149, 255);
+  --star: rgb(255, 255, 153);
+  --header-text: rgb(255, 255, 153);
+  --moon-info-text: rgb(255, 255, 153);
+  --moon-info-bg: rgb(6, 102, 255);
+  --phase-vibe-text: rgb(255, 255, 153);
+  --alerts-text: rgb(255, 255, 153);
+  --alerts-outline: rgb(255, 255, 153);
+  --alerts-dots: rgb(255, 255, 153);
+  --moon-light: rgb(212, 218, 255);
+  --moon-dark: rgb(156, 168, 255);
+}
+
+[data-sign="pisces"] {
+  --bg: rgb(154, 218, 229);
+  --star: rgb(134, 72, 255);
+  --header-text: rgb(134, 72, 255);
+  --moon-info-text: rgb(215, 255, 255);
+  --moon-info-bg: rgb(134, 72, 255);
+  --phase-vibe-text: rgb(134, 72, 255);
+  --alerts-text: rgb(134, 72, 255);
+  --alerts-outline: rgb(134, 72, 255);
+  --alerts-dots: rgb(134, 72, 255);
+  --moon-light: rgb(215, 255, 255);
+  --moon-dark: rgb(115, 175, 191);
+}
+
+/* ==========================================================================
+   2. RESET & VIEWPORT FRAME
+   ========================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background-color: var(--bg);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--transition-theme);
+}
+
+@media (min-width: 520px) {
+  html, body {
+    background-color: #141414;
+  }
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main App Shell: fills mobile edge-to-edge, framed on desktop */
+.phone-frame {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  background-color: var(--bg);
+  color: var(--header-text);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding:
+    calc(env(safe-area-inset-top, 0px) + 12px)
+    24px
+    calc(env(safe-area-inset-bottom, 0px) + 12px)
+    24px;
+  overflow: hidden;
+  transition: background-color var(--transition-theme), color var(--transition-theme);
+}
+
+@media (min-width: 520px) {
+  .phone-frame {
+    height: min(92dvh, 860px);
+    width: auto;
+    aspect-ratio: 1179 / 2556;
+    max-width: 94vw;
+    border-radius: 40px;
+    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    padding: 26px 24px 24px 24px;
+  }
+}
+
+/* ==========================================================================
+   3. TOP HEADER ROW
+   ========================================================================== */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-shrink: 0;
+  z-index: 5;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+
+.star-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.star-svg polygon {
+  fill: var(--star);
+  transition: fill var(--transition-theme);
+}
+
+.header-text {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(14px, 4.5vw, 18px);
+  line-height: 1.25;
+  color: var(--header-text);
+  letter-spacing: -0.02em;
+  transition: color var(--transition-theme);
+}
+
+@media (min-width: 520px) {
+  .header-text {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================================================
+   4. HERO MOON & OVERLAPPING HIGHLIGHT-BAR TYPOGRAPHY
+   ========================================================================== */
+.hero-moon-section {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin: 24px 0 12px 0;
+}
+
+.moon-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.moon-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.moon-svg .moon-light {
+  fill: var(--moon-light);
+  transition: fill var(--transition-theme);
+}
+
+.moon-svg .moon-dark {
+  fill: var(--moon-dark);
+  transition: fill var(--transition-theme);
+}
+
+/* Highlight bar shared editorial zine style */
+.hl-bar {
+  display: inline-block;
+  background-color: var(--moon-info-bg);
+  color: var(--moon-info-text);
+  border-radius: 0;
+  line-height: 1.04;
+  white-space: nowrap;
+  transition: background-color var(--transition-theme), color var(--transition-theme);
+}
+
+/* Upper Right-Aligned Stack */
+.phase-overlay {
+  position: absolute;
+  top: 12%;
+  right: -2%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  z-index: 3;
+  max-width: 104%;
+}
+
+.phase-word {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(44px, 15.5vw, 62px);
+  padding: 2px 7px 3px 7px;
+  letter-spacing: -0.02em;
+}
+
+.illumination-bar {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(13px, 4vw, 16px);
+  padding: 2px 6px;
+  margin-top: 1px;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 520px) {
+  .illumination-bar {
+    font-size: 13px;
+  }
+}
+
+/* Lower Left-Aligned Stack */
+.sign-overlay {
+  position: absolute;
+  bottom: 5%;
+  left: -2%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  z-index: 3;
+  max-width: 104%;
+}
+
+.in-bar {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(13px, 4vw, 16px);
+  padding: 1px 6px 2px 5px;
+}
+
+.sign-bar {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(32px, 11vw, 44px);
+  padding: 1px 8px 4px 7px;
+  letter-spacing: -0.03em;
+  text-transform: lowercase;
+}
+
+@media (min-width: 520px) {
+  .sign-bar {
+    font-size: clamp(28px, 3.8dvh, 38px);
+  }
+}
+
+.house-degree-bar {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(13px, 4.3vw, 17px);
+  padding: 2px 6px;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 520px) {
+  .house-degree-bar {
+    font-size: 12.5px;
+  }
+}
+
+/* ==========================================================================
+   5. PHASE VIBE BLOCK
+   ========================================================================== */
+.phase-vibe-section {
+  flex-shrink: 0;
+  color: var(--phase-vibe-text);
+  font-family: var(--font-mono);
+  margin: 4px 0 36px 0;
+  transition: color var(--transition-theme);
+}
+
+.phase-vibe-label {
+  font-weight: 700;
+  font-size: clamp(11px, 3.3vw, 13.5px);
+  line-height: 1.3;
+  margin-bottom: 2px;
+}
+
+.phase-vibe-copy {
+  font-weight: 400;
+  font-size: clamp(11px, 3.3vw, 13.5px);
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+}
+
+.vibe-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--phase-vibe-text);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: 1px;
+  margin-right: 4px;
+  transition: background-color var(--transition-theme), color var(--transition-theme);
+}
+
+.vibe-sep {
+  margin: 0 5px;
+  opacity: 0.6;
+}
+
+/* ==========================================================================
+   6. ASPECT ALERTS SECTION & SWIPEABLE CARD DECK
+   ========================================================================== */
+.alerts-section {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.alerts-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.alerts-title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 6.8vw, 28px);
+  line-height: 0.9;
+  color: var(--alerts-text);
+  letter-spacing: 0.01em;
+  transition: color var(--transition-theme);
+}
+
+@media (min-width: 520px) {
+  .alerts-title {
+    font-size: 24px;
+  }
+}
+
+/* NOW / 3-DAY Segmented Toggle */
+.mode-toggle {
+  display: inline-flex;
+  border: 1.5px solid var(--alerts-text);
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: border-color var(--transition-theme);
+}
+
+.mode-btn {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  border: none;
+  background: transparent;
+  color: var(--alerts-text);
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.mode-btn.active {
+  background-color: var(--alerts-text);
+  color: var(--bg);
+}
+
+/* Rounded Outline Card Container */
+.alerts-box {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 120px;
+  border: 1.5px solid var(--alerts-outline);
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  transition: border-color var(--transition-theme);
+}
+
+.card-viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+}
+
+.card-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.alert-card {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  padding: 13px 16px 6px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--alerts-text);
+  transition: color var(--transition-theme);
+}
+
+.card-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: clamp(9.5px, 2.55vw, 11px);
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+}
+
+.card-timing {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.card-subtag {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: clamp(9.5px, 2.4vw, 10.5px);
+  opacity: 0.74;
+  margin-top: 2px;
+}
+
+.card-body {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.card-roast {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(16px, 4.7vw, 20px);
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 520px) {
+  .card-roast {
+    font-size: 18.5px;
+  }
+}
+
+/* Subtle Left/Right Tap Zones for One-Handed Navigation */
+.tap-zone {
+  position: absolute;
+  top: 0;
+  bottom: 28px;
+  width: 16%;
+  z-index: 4;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.tap-zone.left { left: 0; }
+.tap-zone.right { right: 0; }
+
+/* Bottom Carousel Dots Row */
+.carousel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 6px 12px 11px 12px;
+  flex-shrink: 0;
+  z-index: 5;
+}
+
+.dot-btn {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--alerts-dots);
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color var(--transition-theme), transform 150ms ease;
+}
+
+.dot-btn.active {
+  background-color: var(--alerts-dots);
+  transform: scale(1.1);
+}
+
+.deck-counter {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--alerts-dots);
+  margin-left: 4px;
+  opacity: 0.85;
+}
+
+/* ==========================================================================
+   7. QA / PREVIEW DRAWER — SAFE TO DELETE WHEN DONE TESTING
+   ========================================================================== */
+.qa-fab {
+  display: none;
+}
+
+@media (min-width: 520px) {
+  .qa-fab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    z-index: 50;
+    background: rgba(255, 255, 255, 0.08);
+    color: #e5e5e5;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    padding: 7px 13px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: background 180ms ease;
+  }
+  .qa-fab:hover {
+    background: rgba(255, 255, 255, 0.16);
+  }
+}
+
+.qa-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 90;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.qa-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.qa-drawer {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: min(330px, 90vw);
+  background: #1a1a1a;
+  color: #f0f0f0;
+  z-index: 100;
+  padding: 20px 18px;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  transform: translateX(100%);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.qa-drawer.open {
+  transform: translateX(0);
+}
+
+.qa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.qa-title {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.qa-close {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 9px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.qa-group {
+  margin-bottom: 16px;
+}
+
+.qa-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #999;
+  margin-bottom: 7px;
+  display: block;
+}
+
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.qa-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+
+.qa-chip {
+  background: #262626;
+  color: #ddd;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 6px 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  cursor: pointer;
+  text-align: center;
+  text-transform: capitalize;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.qa-chip:hover {
+  background: #333;
+}
+
+.qa-chip.active {
+  background: #f5f5f5;
+  color: #111;
+  font-weight: 700;
+  border-color: #f5f5f5;
+}
+
+.qa-status {
+  font-size: 10px;
+  color: #aaa;
+  background: #111;
+  padding: 8px 10px;
+  border-radius: 6px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}

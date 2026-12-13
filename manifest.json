@@ -1,0 +1,31 @@
+{
+  "name": "artemis",
+  "short_name": "artemis",
+  "description": "Personal moon phase & natal transit tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8597ff",
+  "theme_color": "#8597ff",
+  "icons": [
+    {
+      "src": "./icon/app-artemis-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon/app-artemis-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon/app-artemis-icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

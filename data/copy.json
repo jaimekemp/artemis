@@ -1,0 +1,114 @@
+{
+  "_howToEdit": "Add as many one-liners as you want inside any [ ] list, separated by commas. Artemis locks onto one roast per transit event and rotates to the next one the next time that aspect hits.",
+  "phases": [
+    { "id": "new",             "w1": "New",    "w2": "Moon",     "blurb": "blank slate, quiet start" },
+    { "id": "waxing_crescent", "w1": "Waxing", "w2": "Crescent", "blurb": "fresh itch, slow build" },
+    { "id": "first_quarter",   "w1": "First",  "w2": "Quarter",  "blurb": "push-pull, pick a lane" },
+    { "id": "waxing_gibbous",  "w1": "Waxing", "w2": "Gibbous",  "blurb": "building steam, nitpick mode" },
+    { "id": "full",            "w1": "Full",   "w2": "Moon",     "blurb": "loud peak, zero chill" },
+    { "id": "waning_gibbous",  "w1": "Waning", "w2": "Gibbous",  "blurb": "post-peak debrief" },
+    { "id": "last_quarter",    "w1": "Last",   "w2": "Quarter",  "blurb": "cut dead weight" },
+    { "id": "waning_crescent", "w1": "Waning", "w2": "Crescent", "blurb": "rot, rest & ghost" }
+  ],
+  "signs": {
+    "aries": "feral & impatient",
+    "taurus": "stubborn & cozy",
+    "gemini": "yap-heavy & wired",
+    "cancer": "tender & territorial",
+    "leo": "dramatic & generous",
+    "virgo": "petty & hyper-competent",
+    "libra": "charming & indecisive",
+    "scorpio": "intense & suspicious",
+    "sagittarius": "blunt & restless",
+    "capricorn": "dry & locked-in",
+    "aquarius": "detached & contrarian",
+    "pisces": "foggy & romantic"
+  },
+  "houses": {
+    "1": "your body, vibe & ego",
+    "2": "money, treats & self-worth",
+    "3": "texts, errands & hot takes",
+    "4": "home, roots & nesting",
+    "5": "fun, flirting & creative chaos",
+    "6": "chores, health & daily grind",
+    "7": "partners, mirrors & beef",
+    "8": "shared resources & deep shit",
+    "9": "big ideas, travel & soapboxes",
+    "10": "career, rep & being perceived",
+    "11": "friends, group chats & wishlists",
+    "12": "brain rot, dreams & solitude"
+  },
+  "quietSky": "No direct hits right now — just the Moon hanging out in your {house} house.",
+  "oneLiners": {
+    "mercury": {
+      "square": ["bitch watch your mouth today — your filter is offline."],
+      "conjunction": ["you're about to say the quiet part out loud. at least make it funny."],
+      "opposition": ["someone is going to test your patience with a dumb question. breathe."],
+      "trine": ["sharp tongue, zero effort. roast responsibly."],
+      "sextile": ["good day to send that blunt text you've been drafting."]
+    },
+    "mars_uranus": {
+      "conjunction": ["go scorched earth if you have to, just don't text your ex."],
+      "square": ["feral impulse alert — step away from the scissors and the checkout cart."],
+      "opposition": ["everyone is moving too slow and you're one minor inconvenience from snapping."],
+      "trine": ["chaotic competence unlocked. ride the weird wave."],
+      "sextile": ["spontaneous side-quest energy. say yes to something mildly unhinged."]
+    },
+    "sat_ven_mc": {
+      "conjunction": ["high standards, cold boundaries, hot outfit. don't settle."],
+      "square": ["you want to be adored AND left completely alone. pick a struggle."],
+      "opposition": ["work vs. pleasure tug-of-war. buy yourself a little treat anyway."],
+      "trine": ["effortlessly intimidating and charming. ask for what you want."],
+      "sextile": ["solid vibes for locking in a boundary without apologizing."]
+    },
+    "neptune": {
+      "conjunction": ["structured delulu is peaking — romanticize your life, not a red flag."],
+      "square": ["your brain is 40% fog, 60% vibes. double-check the calendar."],
+      "opposition": ["reality check incoming. yes, you actually do have to answer that email."],
+      "trine": ["immaculate daydreaming weather. let the spreadsheet wait."],
+      "sextile": ["trust the weird hunch today, it's probably right."]
+    },
+    "pluto": {
+      "conjunction": ["you're going to be horny and/or suspicious and that's ok."],
+      "square": ["power struggle alert — don't take the bait, just stare silently."],
+      "opposition": ["someone's projecting their shit onto you. return to sender."],
+      "trine": ["quietly ruthless energy. great day to cut a tie cleanly."],
+      "sextile": ["deep-dive intuition is sharp. you already know the truth."]
+    },
+    "sun": {
+      "conjunction": ["main character energy, slightly detached. own the room."],
+      "square": ["mood vs. ego friction. take a walk before you start a petty debate."],
+      "opposition": ["people are perceiving you too loudly today. mute notifications."],
+      "trine": ["rare alignment where your mood and your brain actually agree."],
+      "sextile": ["easy confidence. pitch the weird idea."]
+    },
+    "moon": {
+      "conjunction": ["lunar return! dramatic, cozy, and deeply deserving of snacks."],
+      "square": ["feelings are loud and slightly theatrical. hydrate and lay down."],
+      "opposition": ["you want comfort, not advice. tell everyone to shush."],
+      "trine": ["soft, warm, unbothered. protect your peace at all costs."],
+      "sextile": ["good emotional flow — check in on your favorite people."]
+    },
+    "asc": {
+      "conjunction": ["your vibe is magnetic and stubborn today. move at your own pace."],
+      "square": ["body says rot on the couch, calendar says otherwise."],
+      "opposition": ["mirror check: whatever annoys you in them is a boundary you need."],
+      "trine": ["looking good, feeling grounded. zero notes."],
+      "sextile": ["smooth first impressions. wear the bold color."]
+    },
+    "jupiter": {
+      "conjunction": ["big feelings, big yap. don't promise to do three favors at once."],
+      "square": ["overdoing it is your love language today. maybe just one more hit."],
+      "opposition": ["optimism vs. reality — split the difference and get takeout."],
+      "trine": ["lucky little boost. say yes to the invite."],
+      "sextile": ["good news or a funny gossip drop is floating your way."]
+    },
+    "_fallback": {
+      "conjunction": ["direct hit — feel it fully, then move on."],
+      "square": ["friction in the air. don't start a fight you're too tired to finish."],
+      "opposition": ["push-pull energy. find the middle ground or take a nap."],
+      "trine": ["smooth sailing. don't overthink a good thing."],
+      "sextile": ["subtle green light — take the easy win."]
+    }
+  }
+}
